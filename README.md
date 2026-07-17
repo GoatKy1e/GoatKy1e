@@ -34,4 +34,4 @@ I build things across the whole stack — from webcam ML pipelines and blockchai
 
 ## 📫 Reach Me
 
-📧 meekail.mugdho@gmail.com · 💼 [Portfolio](https://meekailkamalmugdho.netlify.app)
+📧 meekail.mugdho@gmail.com ·
