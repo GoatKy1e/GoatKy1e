@@ -30,7 +30,7 @@ I build things across the whole stack — from webcam ML pipelines and blockchai
 
 **Systems & Networking:** Linux (Rocky, Ubuntu, Arch, CachyOS) · Postfix/Dovecot · Apache · DNS/DHCP/NFS · SSL/TLS · Cisco Packet Tracer
 
-**Tools:** Git/GitHub · NI LabVIEW · Vercel · NetBeans
+**Tools:** Git/GitHub · NI LabVIEW · Vercel · NetBeans · Postman · Httpie
 
 ## 📫 Reach Me
 
